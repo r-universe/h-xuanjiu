@@ -5,6 +5,9 @@
 [submodule "Nematode"]
 	path = Nematode
 	url = https://github.com/h-xuanjiu/nematode
+[submodule "RResult"]
+	path = RResult
+	url = https://github.com/h-xuanjiu/rresult
 [submodule "ncmR"]
 	path = ncmR
 	url = https://github.com/h-xuanjiu/ncmr
